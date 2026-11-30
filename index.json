@@ -1,0 +1,40 @@
+{
+  "$schema": "https://cirqua.dev/schemas/market-index.v1.json",
+  "indexVersion": 1,
+  "name": "方圆官方市场",
+  "updatedAt": "2026-11-30",
+  "extensions": [
+    {
+      "id": "cirqua.hero-card",
+      "name": "英雄卡",
+      "type": "hero-card",
+      "version": "1.0.0",
+      "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从方圆桌面端内置功能拆分而来。",
+      "author": "方圆 Cirqua",
+      "tags": [
+        "首页",
+        "立绘",
+        "官方"
+      ],
+      "manifest": "extensions/cirqua.hero-card/1.0.0/manifest.json",
+      "sha256": "05158fb3cefd092e05f92d5577c5f98c508fc29baccf5ab7e554c5496588a26a",
+      "size": 622557
+    },
+    {
+      "id": "cirqua.theme-celadon",
+      "name": "青瓷",
+      "type": "theme",
+      "version": "1.0.0",
+      "description": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
+      "author": "方圆 Cirqua",
+      "tags": [
+        "主题",
+        "示例",
+        "官方"
+      ],
+      "manifest": "extensions/cirqua.theme-celadon/1.0.0/manifest.json",
+      "sha256": "0ba02793e02c8d8e95190670a43654f28bf03c3455bc81b23793d0f42532582f",
+      "size": 582
+    }
+  ]
+}

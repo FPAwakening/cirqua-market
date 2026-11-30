@@ -1,0 +1,13 @@
+{
+  "id": "cirqua.hero-card",
+  "name": "英雄卡",
+  "version": "1.0.0",
+  "type": "hero-card",
+  "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从方圆桌面端内置功能拆分而来。",
+  "author": { "name": "方圆 Cirqua", "url": "https://github.com/FPAwakening/cirqua" },
+  "license": "Apache-2.0",
+  "tags": ["首页", "立绘", "官方"],
+  "engines": { "cirqua": ">=0.0.0" },
+  "permissions": ["ui.home-card"],
+  "entry": "hero.json"
+}

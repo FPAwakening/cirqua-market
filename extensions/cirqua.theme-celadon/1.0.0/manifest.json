@@ -1,0 +1,38 @@
+{
+  "$schema": "https://cirqua.dev/schemas/extension-manifest.v1.json",
+  "manifestVersion": 1,
+  "id": "cirqua.theme-celadon",
+  "name": "青瓷",
+  "version": "1.0.0",
+  "type": "theme",
+  "description": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
+  "author": {
+    "name": "方圆 Cirqua",
+    "url": "https://github.com/FPAwakening/cirqua"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "主题",
+    "示例",
+    "官方"
+  ],
+  "engines": {
+    "cirqua": ">=0.0.0"
+  },
+  "permissions": [
+    "ui.theme"
+  ],
+  "entry": "theme.json",
+  "files": [
+    {
+      "path": "theme.json",
+      "sha256": "c21f56a508ce8f36c2184ab22581e8d56224e92258b42d82d59cd07f49ce2e3a",
+      "size": 582
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "cirqua-official-2026",
+    "value": "db761f705c946c51b515744c5ef356d4d9cc0870a1bdec43d32b4171e70278eb5ee86286c01b97a632bbad6c4346a76d1e7cf52e22d2056b36a5716bf80f4003"
+  }
+}

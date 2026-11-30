@@ -1,0 +1,13 @@
+{
+  "id": "cirqua.theme-celadon",
+  "name": "青瓷",
+  "version": "1.0.0",
+  "type": "theme",
+  "description": "示例主题：青瓷色调，深浅两种外观都有对应的底色和线条，圆角稍大。只包含设计 token，不含任何代码。",
+  "author": { "name": "方圆 Cirqua", "url": "https://github.com/FPAwakening/cirqua" },
+  "license": "Apache-2.0",
+  "tags": ["主题", "示例", "官方"],
+  "engines": { "cirqua": ">=0.0.0" },
+  "permissions": ["ui.theme"],
+  "entry": "theme.json"
+}

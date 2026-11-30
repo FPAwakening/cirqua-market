@@ -1,0 +1,15 @@
+{
+  "title": "今天做点什么",
+  "sub": "选择项目目录，然后把任务交给 Agent",
+  "defaultArt": "sentinel",
+  "defaultColour": "plain",
+  "artwork": [
+    { "id": "sentinel", "label": "守望者", "file": "art/sentinel.webp", "tint": true },
+    { "id": "strategist", "label": "工程师", "file": "art/strategist.webp", "tint": true },
+    { "id": "back", "label": "回望", "file": "art/back.webp", "tint": false },
+    { "id": "lifter", "label": "举铁", "file": "art/lifter.webp", "tint": false },
+    { "id": "boxer", "label": "缠带", "file": "art/boxer.webp", "tint": false },
+    { "id": "flex", "label": "背肌", "file": "art/flex.webp", "tint": false },
+    { "id": "fox", "label": "小狐", "file": "art/fox.webp", "tint": false }
+  ]
+}

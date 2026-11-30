@@ -1,0 +1,73 @@
+{
+  "$schema": "https://cirqua.dev/schemas/extension-manifest.v1.json",
+  "manifestVersion": 1,
+  "id": "cirqua.hero-card",
+  "name": "英雄卡",
+  "version": "1.0.0",
+  "type": "hero-card",
+  "description": "工作台首页的英雄卡：可换颜色、立绘和文案，带指针视差效果，也能上传自己的图片。从方圆桌面端内置功能拆分而来。",
+  "author": {
+    "name": "方圆 Cirqua",
+    "url": "https://github.com/FPAwakening/cirqua"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "首页",
+    "立绘",
+    "官方"
+  ],
+  "engines": {
+    "cirqua": ">=0.0.0"
+  },
+  "permissions": [
+    "ui.home-card"
+  ],
+  "entry": "hero.json",
+  "files": [
+    {
+      "path": "art/back.webp",
+      "sha256": "595f6417cf33f7004737095bc9cb915f706f7ce647af0fca790ca1027812770c",
+      "size": 82958
+    },
+    {
+      "path": "art/boxer.webp",
+      "sha256": "1e73069ae562ab2b3c25efa7221aa6c13ce7a84eba8f6c0b95eeaa903e8f0375",
+      "size": 94506
+    },
+    {
+      "path": "art/flex.webp",
+      "sha256": "c87ab36b76afb553791fcc5c0a765acc3a6cc18b14bf638830d1c006f8a16b4a",
+      "size": 118354
+    },
+    {
+      "path": "art/fox.webp",
+      "sha256": "3541792110a1b1649ed260632d8de222479970c0001e0cdaed6858d50841f37c",
+      "size": 57132
+    },
+    {
+      "path": "art/lifter.webp",
+      "sha256": "f31468a2f8f7e7d442ea02132646f0ae0441a2abfcc2fa509da8abf670c834f9",
+      "size": 116462
+    },
+    {
+      "path": "art/sentinel.webp",
+      "sha256": "4c5983e78aaf9f164227078f690043e3403ca41c8c11dd794cf6b1944d85b735",
+      "size": 71886
+    },
+    {
+      "path": "art/strategist.webp",
+      "sha256": "318210371cacb8e28b52b53b92863afaba22f0ed54426259a935bace05fe4667",
+      "size": 80492
+    },
+    {
+      "path": "hero.json",
+      "sha256": "93d6ceb59fe9e76d726b17d79b51aeec7ec3f8a8726d7eb2c9afb8ee22958456",
+      "size": 767
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "cirqua-official-2026",
+    "value": "92523b8c5977c81922b123e5fb78e248575b002f188b31716c2ea027fbc90b534dadb98b21f30ca83a540314ebaca5a7351ad0def0359c62a5c332b56091a008"
+  }
+}
