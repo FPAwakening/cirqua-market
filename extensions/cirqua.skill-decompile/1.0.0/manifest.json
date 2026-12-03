@@ -1,0 +1,32 @@
+{
+  "$schema": "https://cirqua.dev/schemas/extension-manifest.v1.json",
+  "manifestVersion": 1,
+  "id": "cirqua.skill-decompile",
+  "name": "二进制分析",
+  "version": "1.0.0",
+  "type": "skill",
+  "description": "教 Agent 分析 PE 二进制：PE 骨架、.NET 元数据、反汇编，用于自有或获授权资产的审计摸底。",
+  "author": {
+    "name": "方圆"
+  },
+  "license": "MIT",
+  "engines": {
+    "cirqua": ">=0.0.0"
+  },
+  "permissions": [
+    "agent.skill"
+  ],
+  "entry": "SKILL.md",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "e830bc5be18419200270c2ecb86f46df5fb8696af7e0175b3264f8382848af22",
+      "size": 5345
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "cirqua-official-2026",
+    "value": "3b670b719cb933ef27f5dd98b7fd0f13b215d9b4cdceebeb95d95634e4b3280a83f27e64a5a9b2ee921ca0518c65b9b7e13f1f2a594577d9aededb18f473d903"
+  }
+}
